@@ -1,0 +1,132 @@
+body {
+	padding: 12px 30px 10px 35px;
+	margin: 12px 30px 10px 35px;
+	background-color: darkblue;
+	padding-bottom: 200px;
+}
+
+#box{
+	background-color: lavender;
+	font-family: Gill Sans MT;
+	color: crimson;
+	min-height: 100vh;
+	padding: 5px 30px 10px 35px;
+}
+#navbar{
+	background-color: mediumorchid;
+}
+.nav-link{
+	color: black;
+	font-weight: bold;
+}
+.nav-link:hover{
+	color: red;
+	font-style: italic;
+}
+#top{
+	color: inherit;
+	text-align: center;
+}
+.subtitle{
+	color: yellow;
+	font-style: italic;
+}
+#tt{
+	color: crimson;
+}
+p{
+	color: darkviolet;
+}
+
+.t{
+	position: absolute;
+	top: 100px;
+	left: 600px;
+	width: 350px;
+	height: 300px;
+	display: inline-block;
+	border: 8px solid rebeccapurple;
+	overflow: scroll;
+}
+.table-box{
+	position: relative;
+	display: inline-block;
+	margin-right: 10px;
+	vertical-align: 10px;
+}
+.dropdown{
+	position: relative;
+	display: inline-block;	
+}
+.dropdown-menu{
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	background-color: greenyellow;
+	white-space: nowrap;
+}
+.dropdown:hover .dropdown-menu{
+	display: block;
+}
+span{
+	text-decoration: underline;
+}
+
+.im{
+	border: 10px groove crimson;
+	display: inline-block;
+}
+.j3{
+	top: 767px;
+	Right: 111px;
+	position: absolute;
+	border: 10px ridge violet;
+	text-align: center;
+	color: violet;
+}
+
+.end{
+	top: 868px;
+	position: absolute;
+	left: 669px;
+	color: red;
+	border: 7px outset crimson;
+}
+.z{
+	position: relative;
+	z-index: 1;
+	border: 10px ridge crimson;
+	
+}
+.z2{
+	position: absolute;
+	z-index: 2;
+	left: 220px;
+	top: 237px;
+	border: 10px ridge violet;
+}
+.z3{
+	float: right;
+	margin-left: 30px;
+	top: 500px;
+	width: 150px;
+	height: 150px;
+	clip-path: circle(51%);
+	shape-outside: circle(51%);
+}
+.pp{
+	clear: right;
+	top: 300px;
+}
+
+ 
+.left{
+
+}
+.main{
+
+}
+.right{
+
+}

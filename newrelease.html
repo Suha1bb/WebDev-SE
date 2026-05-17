@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="styles.css"/>
+    <title>Movies</title>
+</head>
+
+<body>
+    <style>
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+    @media(min-with:500px) and (max-width:900px ){
+        .card:nth-child(1),
+        .card:nth-child(2){
+            float: left;
+            width: 45%;
+            margin-right: 2.5%;
+            margin-left: 2.5%;
+            }
+            .card:nth-child(3){
+                clear: both;
+                width: 45%;
+                margin-right: auto;
+                margin-left: auto;
+                float: none;
+            }
+    }
+    @media (min-width: 900px){
+        .card {
+            float: left;
+            width: 33.33%;
+            margin-bottom: 0;
+        }
+    }
+    </style>
+
+
+    <div id="box">
+        <nav id="navbar">
+            <a href="index.html" class="nav-link">Home</a> |
+            
+            <span class="dropdown"> 
+                <span class="nav-link"> New Releases
+                    <a href="newrelease.html" class="dropdown-menu"> Latest Movies </a>
+                </span>
+            </span>
+            <a href="about/about.html" class="nav-link">About Us</a> |
+            <a href="movies.html" class="nav-link">Movies</a> |
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <h1 id="top">Latest Intel Core Ultra</h1>
+
+        <p>Just type in your credit card, millions trust us :)</p>
+<div class="gellery">
+
+        <div class="card">
+        <img src="v1.jpg" />
+        </div>
+
+        <div class="card">
+        <img src="v2.jpg" class="main"/>
+        </div>
+
+        <div class="card">
+        <img src="v3.jpg" class="right"/>
+            </div>
+
+</div>
+    </body>
+    </html>
